@@ -8,7 +8,7 @@
 - Đơn vị tiền: VNĐ
 - “Giá bán lẻ KN” được chép nguyên văn từ tài liệu, hiểu là giá bán lẻ khuyến nghị/giá niêm yết.
 - “Giá sau giảm” do Muse tính bằng Giá bán lẻ KN trừ mức giảm tương ứng, không phải cột có sẵn trong ảnh.
-- Mức công khai: chưa được Xuân xác nhận. Không tự đăng mức giảm hoặc giá sau giảm lên Page khi chưa được duyệt.
+- Mức công khai: Xuân xác nhận ngày 15/12/2026 mức giảm và giá sau giảm được đăng công khai.
 
 | Mã Model | Dòng xe / phiên bản | Giá bán lẻ KN | Giảm giá VIN25 | Giá sau giảm VIN25 | Giảm giá VIN26 | Giá sau giảm VIN26 |
 |---|---|---:|---:|---:|---:|---:|
