@@ -1,0 +1,25 @@
+# Kho ảnh Hyundai Xuân gửi (TL H) — cập nhật 15/12/2026
+
+Ảnh gốc lưu tại `~/workspace/cong-viec-hyundai-media/<thư mục>/` trong máy Muse (repo GitHub chỉ lưu văn bản). Dùng dựng bài/video Page Hyundai; không trộn sang VinFast. Ảnh lộ bảng hiệu đại lý khác (vd Hyundai Bắc Giang) phải cắt khung hoặc tránh dùng cho Page Hyundai Long An.
+
+## Accent
+- AT Tiêu chuẩn Trắng: 6 ảnh (`accent-at-tieu-chuan-trang`)
+- AT Tiêu chuẩn Đỏ: 9 ảnh (`accent-at-tieu-chuan-do`)
+- Đặc biệt Trắng: 7 ảnh (`accent-dac-biet-trang`)
+- Đặc biệt Đen: 8 ảnh (`accent-dac-biet-den`) — Xuân đã sửa nhãn, không phải AT Tiêu chuẩn
+- Cao cấp Trắng: 10 ảnh (`accent-cao-cap-trang`)
+- Cao cấp Đen: 3 ảnh (`accent-cao-cap-den`)
+
+## Creta
+- Tiêu chuẩn Trắng: 15 ảnh (`creta-tieu-chuan-trang`)
+- Tiêu chuẩn Đen: 14 ảnh (`creta-tieu-chuan-den`)
+- Đặc biệt Trắng: 5 ảnh (`creta-dac-biet-trang`) — đã làm ảnh quảng cáo 15/12 từ ảnh thật
+- Đặc biệt Đỏ: 9 ảnh (`creta-dac-biet-do`)
+- Cao cấp Trắng: 21 ảnh (`creta-cao-cap-trang`)
+- N Line Xám: 23 ảnh (`creta-nline-xam`)
+- N Line Trắng: 13 ảnh (`creta-nline-trang`)
+- N Line Đỏ: 10 ảnh (`creta-nline-do`) — vài ảnh lộ bảng hiệu Hyundai Bắc Giang
+- N Line Đen: 12 ảnh (`creta-nline-den`)
+
+## Chưa có ảnh
+- Stargazer, Tucson, Palisade (đang chờ Xuân gửi TL H)
