@@ -66,3 +66,5 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Video Page Hyundai: luôn thêm nhạc nhẹ không lời âm lượng thấp và lồng tiếng tiếng Việt đọc giá/kêu gọi nhắn tin (Xuân chốt 15/12/2026). Ưu tiên mẫu thiết kế đẹp kiểu Canva/CapCut: chữ lớn rõ, hook giá giây đầu.
 
 - Ảnh TL H Xuân cung cấp: dùng Canva làm mẫu bìa đẹp, chọn nhiều mẫu theo thời điểm (Tết, ưu đãi tháng, trả trước thấp, xe mới về, giao xe) để đăng sinh động hấp dẫn (Xuân chốt 15/12/2026). Ảnh thật vẫn là ảnh chính, mẫu Canva là khung chữ/giá; không dùng ảnh AI thay xe thật.
+
+- Giọng lồng tiếng chốt 15/12/2026: nữ tiếng Việt Glad Kite (avocado_v2:vd3_vd2_r8_rep5k_3492_v068_28k_g5k), tốc độ 92, lời thoại tự nhiên kiểu người bán (anh chị ơi, ạ, câu ngắn). Nam trầm dùng cho xe cao cấp khi cần.
