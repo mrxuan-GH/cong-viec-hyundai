@@ -1,7 +1,7 @@
 # Quy tắc làm việc với Muse
 
 ## Giọng văn
-- Cách xưng hô với khách:
+- Cách xưng hô với khách: “em – anh/chị” như các bài hiện tại (Xuân chốt 15/12/2026)
 - Phong cách bài đăng: gần gũi / chuyên nghiệp / hài hước / ngắn gọn
 - Độ dài bài thường dùng:
 - Emoji: dùng nhiều / dùng ít / không dùng
@@ -12,9 +12,12 @@
 Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung tách riêng.
 
 ### Page Hyundai
-- Số bài mỗi tuần:
-- Ngày đăng:
-- Giờ đăng:
+- Chiến dịch 15/12–31/12/2026: 1 bài chính/ngày, xen kẽ ảnh và video/Reels. Video tự tạo dựa theo tệp hình ảnh Xuân cung cấp kèm nhãn TL H/TL HD.
+- Xuân duyệt cả lịch 7 ngày một lần, sau đó Muse lên lịch tự đăng đúng nội dung đã duyệt.
+- Làm trước trên Page Hyundai, sau này mới áp dụng Page VinFast.
+- Số bài mỗi tuần: 7 (trong chiến dịch trên)
+- Ngày đăng: hằng ngày
+- Giờ đăng: chờ Xuân duyệt trong lịch 7 ngày
 - Tỷ lệ nội dung: báo giá / khuyến mãi / kiến thức / giao xe / lái thử
 
 ### Page VinFast
@@ -37,6 +40,8 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Dùng ảnh khách hàng, ảnh giao xe hoặc thông tin cá nhân
 
 ## Điều không được làm
+- Tuyệt đối không hứa ưu đãi thêm ngoài chính sách đã xác nhận, không cam kết chính xác thời gian giao xe (Xuân chốt 15/12/2026).
+- Tránh từ khóa/cụm từ vi phạm chính sách quảng cáo Facebook: hứa hẹn tuyệt đối, gây hiểu lầm về giá/ưu đãi, chèn ép thời gian không có thật, so sánh hạ thấp đối thủ, nội dung giật gân.
 - Bịa giá, khuyến mãi, tồn kho hoặc thời gian giao xe
 - Đăng giá sàn và thông tin nội bộ
 - Hứa duyệt vay, lãi suất hoặc quà tặng chưa được xác nhận
