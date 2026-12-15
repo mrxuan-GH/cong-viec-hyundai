@@ -28,3 +28,6 @@
 - Stargazer Tiêu chuẩn Trắng: 11 (`stargazer-tieu-chuan-trang`); Đặc biệt Trắng: 7 (`stargazer-dac-biet-trang`); Đặc biệt Đỏ: 11 (`stargazer-dac-biet-do`); Cao cấp Trắng: 8 (`stargazer-cao-cap-trang`, logo Premium, tem 6,45L/100km)
 - Tucson Tiêu chuẩn Trắng: 7 (`tucson-tieu-chuan-trang`, vài ảnh lộ chữ Hyundai Thành Công Phú Yên); Tiêu chuẩn Đỏ: 4 (`tucson-tieu-chuan-do`); Tiêu chuẩn Đen: 5 (`tucson-tieu-chuan-den`)
 - Tổng kho: 219 ảnh JPG. Còn thiếu Palisade và các bản Đặc biệt/Turbo/N Line/Hybrid của Tucson, Stargazer X/X Cao cấp.
+- Tucson Đặc biệt Trắng: 6 (`tucson-dac-biet-trang`)
+- Palisade Hybrid Prestige Trắng: 14 (`palisade-hybrid-prestige-trang`, chụp tại Hyundai Long An, logo hybrid, mâm 20 inch Pirelli Scorpion)
+- Tổng kho: 239 ảnh JPG, đủ 5 dòng Accent/Creta/Stargazer/Tucson/Palisade.
