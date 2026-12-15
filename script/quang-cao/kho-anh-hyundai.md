@@ -35,3 +35,4 @@
 - Palisade Hybrid Calligraphy Trắng: 7 (`palisade-hybrid-calligraphy-trang`, nội thất nâu)
 - Palisade Hybrid Calligraphy Đỏ: 15 (`palisade-hybrid-calligraphy-do`, nội thất nâu, cửa sổ trời)
 - Tổng kho cập nhật: 279 ảnh JPG.
+- Santa Fe Calligraphy 2.5 Turbo Trắng: 30 ảnh showroom Hyundai Long An (TL H, nhận 15/12/2026), thư mục santafe-calligraphy-2-5-turbo-trang/
