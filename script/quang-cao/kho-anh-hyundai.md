@@ -31,3 +31,7 @@
 - Tucson Đặc biệt Trắng: 6 (`tucson-dac-biet-trang`)
 - Palisade Hybrid Prestige Trắng: 14 (`palisade-hybrid-prestige-trang`, chụp tại Hyundai Long An, logo hybrid, mâm 20 inch Pirelli Scorpion)
 - Tổng kho: 239 ảnh JPG, đủ 5 dòng Accent/Creta/Stargazer/Tucson/Palisade.
+- Palisade Hybrid Prestige Đen: 13 (`palisade-hybrid-prestige-den`, vài ảnh lộ Hyundai Việt Trì)
+- Palisade Hybrid Calligraphy Trắng: 7 (`palisade-hybrid-calligraphy-trang`, nội thất nâu)
+- Palisade Hybrid Calligraphy Đỏ: 15 (`palisade-hybrid-calligraphy-do`, nội thất nâu, cửa sổ trời)
+- Tổng kho cập nhật: 279 ảnh JPG.
