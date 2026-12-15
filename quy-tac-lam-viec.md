@@ -47,3 +47,5 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Muse đưa dữ liệu Hyundai vào repo Hyundai, đặt tên thư mục/file rõ ràng, ghi ngày và nguồn để dễ truy xuất.
 - Không trộn dữ liệu VinFast vào repo này.
 - Nếu chưa rõ hãng, ngày áp dụng hoặc mức công khai/nội bộ, hỏi lại trước khi lưu.
+- Nhãn ngắn khi gửi dữ liệu Hyundai: “TL HD”. Nhãn đầy đủ “tài liệu Hyundai” cũng có nghĩa tương tự.
+- Nhãn ngắn hiện dùng cho Hyundai là “TL H” (thay cho “TL HD”).
