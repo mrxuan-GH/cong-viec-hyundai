@@ -2,7 +2,7 @@
 
 ## Page Hyundai
 - Tên Page:
-- Link Page:
+- Link Page: https://www.facebook.com/mrxuan0937863862/ (Xuân cung cấp ngày 15/12/2026; tên hiển thị/quyền quản trị sẽ xác nhận khi Page được cấp quyền truy cập)
 - Showroom / đại lý:
 - Địa chỉ:
 - Khu vực bán chính:
