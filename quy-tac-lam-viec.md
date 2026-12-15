@@ -64,3 +64,5 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Đo lường hằng tuần: tổng hợp tin nhắn/số điện thoại/lượt xem theo bài, nhân bản mẫu hiệu quả, bỏ mẫu yếu; mỗi tuần chỉ đổi một yếu tố để test (giờ đăng, định dạng, tiêu đề).
 
 - Video Page Hyundai: luôn thêm nhạc nhẹ không lời âm lượng thấp và lồng tiếng tiếng Việt đọc giá/kêu gọi nhắn tin (Xuân chốt 15/12/2026). Ưu tiên mẫu thiết kế đẹp kiểu Canva/CapCut: chữ lớn rõ, hook giá giây đầu.
+
+- Ảnh TL H Xuân cung cấp: dùng Canva làm mẫu bìa đẹp, chọn nhiều mẫu theo thời điểm (Tết, ưu đãi tháng, trả trước thấp, xe mới về, giao xe) để đăng sinh động hấp dẫn (Xuân chốt 15/12/2026). Ảnh thật vẫn là ảnh chính, mẫu Canva là khung chữ/giá; không dùng ảnh AI thay xe thật.
