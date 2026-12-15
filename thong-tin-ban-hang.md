@@ -3,9 +3,9 @@
 ## Page Hyundai
 - Tên Page:
 - Link Page: https://www.facebook.com/mrxuan0937863862/ (Xuân cung cấp ngày 15/12/2026; tên hiển thị/quyền quản trị sẽ xác nhận khi Page được cấp quyền truy cập)
-- Showroom / đại lý:
+- Showroom / đại lý: Hyundai Long An
 - Địa chỉ:
-- Khu vực bán chính:
+- Khu vực bán chính: Long An, Tiền Giang, TP.HCM
 - Số điện thoại công khai:
 - Zalo công khai:
 - Giờ làm việc:
@@ -22,7 +22,7 @@
 
 ## Dịch vụ hỗ trợ khách
 - Lái thử:
-- Trả góp:
+- Trả góp: trả trước tối thiểu 15%, vay tối đa 85% giá trị xe (Xuân xác nhận 15/12/2026; điều kiện cụ thể theo hồ sơ/ngân hàng)
 - Đăng ký, đăng kiểm:
 - Giao xe tận nơi:
 - Thu xe cũ đổi xe mới:
