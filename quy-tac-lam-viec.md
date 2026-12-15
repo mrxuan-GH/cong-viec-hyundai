@@ -54,3 +54,11 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Nếu chưa rõ hãng, ngày áp dụng hoặc mức công khai/nội bộ, hỏi lại trước khi lưu.
 - Nhãn ngắn khi gửi dữ liệu Hyundai: “TL HD”. Nhãn đầy đủ “tài liệu Hyundai” cũng có nghĩa tương tự.
 - Nhãn ngắn hiện dùng cho Hyundai là “TL H” (thay cho “TL HD”).
+
+## Phương pháp nuôi Page Hyundai (Xuân chốt 15/12/2026)
+- Reels dọc 15-30 giây, hook giá/trả trước ngay giây đầu, mỗi video một ý, dùng ảnh/video thật TL H, không đăng lại video còn watermark nền tảng khác.
+- Series xoay vòng: "Trả trước X triệu mua được xe gì?", "Giá lăn bánh hôm nay", "Đặc biệt hay Cao cấp?", "Hỏi đáp trả góp", "Xe thật tại showroom". Mỗi tuần: 3 Reels series + 2 bài giá/lăn bánh + 1 bài so sánh + 1 bài hỏi đáp, vẫn 1 bài/ngày, xoay dòng xe/phiên bản/màu, không lặp cùng phiên bản trong 7 ngày.
+- Cuối bài có câu hỏi thật để khách bình luận (so sánh phiên bản/dòng xe), trả lời bình luận/tin nhắn càng nhanh càng tốt, ghim bình luận kêu gọi để lại số điện thoại/Zalo nhận giá lăn bánh.
+- SEO Facebook: đưa cụm khách hay tìm (dòng xe + Long An/Tiền Giang/TP.HCM, giá lăn bánh, trả góp) vào dòng đầu caption và hashtag địa phương; caption đủ thông tin giá, trả trước, khu vực.
+- Tự động cập nhật khuyến mãi: Xuân gửi bảng giá mới TL H thì cập nhật giá sau giảm/mức giảm/trả trước 15% vào bài chưa đăng, báo Xuân duyệt lại phần giá đã đổi; bài đã đăng giữ nguyên.
+- Đo lường hằng tuần: tổng hợp tin nhắn/số điện thoại/lượt xem theo bài, nhân bản mẫu hiệu quả, bỏ mẫu yếu; mỗi tuần chỉ đổi một yếu tố để test (giờ đăng, định dạng, tiêu đề).
