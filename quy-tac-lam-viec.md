@@ -72,3 +72,13 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Khung giờ đăng Page Hyundai (nghiên cứu 15/12/2026): ngành ô tô VN đỉnh 07:00-08:15 và 20:00-21:45, tốt Thứ 3-5 và sáng cuối tuần; Reels đăng sớm hơn giờ cao điểm 30-45 phút (18:45-19:15 cho đỉnh tối, 11:15-11:30 cho đỉnh trưa); bài ảnh/giá đăng 11:45 hoặc 20:00. Tuần đầu test luân phiên các khung này, đo tin nhắn/SĐT rồi chốt giờ vàng riêng của Page.
 
 - Nhịp đăng Page Hyundai chốt 15/12/2026: mỗi ngày 2 bài viết/ảnh + 2 video/Reels. Khung giờ: 07:30 ảnh giá/hỏi đáp, 11:30 Reels trước đỉnh trưa, 19:00 Reels trước đỉnh tối, 20:30 ảnh so sánh/câu hỏi bình luận.
+
+## Quy tắc quản lý Page Hyundai (Xuân chốt 15/12/2026, thay cách xoay 5 dòng/4 bài ngày)
+- Mục tiêu lấy Lead: Inbox nhận báo giá, Comment đăng ký lái thử, Gọi Hotline 0937.863.862.
+- Cấm: bịa giá/ưu đãi/feedback; ghi "giá rẻ nhất thị trường", "bao đậu ngân hàng 100%", "lãi suất 0%" khi Xuân chưa cung cấp văn bản; đăng 2 bài bán hàng liên tiếp (giữa 2 bài bán phải có 1 bài giá trị/trải nghiệm); dùng ảnh xe bản nước ngoài khác bản Việt Nam.
+- 4 dòng xe chủ lực Xuân đưa ra lúc đầu: Stargazer, Creta, Tucson, Accent (Palisade chỉ đăng khi Xuân yêu cầu riêng).
+- Tỷ lệ nội dung tuần: 30% Giá trị, 30% Trải nghiệm, 25% Bán hàng, 15% Sự kiện/Thương hiệu.
+- Giờ đăng: 11:30 bài giá trị/so sánh; 20:00 bài bán hàng/video lái thử.
+- Mỗi bài 1 thông điệp chính, 1 CTA duy nhất trong 3 CTA: "Inbox nhận báo giá lăn bánh theo tỉnh" / "Comment 'LÁI THỬ' để giữ suất" / "Gọi Hotline 0937.863.862".
+- Trước khi trả bài tự chấm: Hook giữ chân 3 giây đầu, đúng 1 thông điệp, giá khớp bảng giá Xuân đưa, CTA rõ. Dưới 7/10 tự viết lại.
+- Dữ liệu cố định: Hyundai Long An, Hotline/Zalo 0937.863.862, Số 24 QL1A, Khu TTHCT, Phường Long An, Tỉnh Tây Ninh, khu vực Long An/Tiền Giang/TP.HCM, bảng giá Tiền Giang 12/2026, phong cách em–anh/chị gần gũi nói thẳng về tiền.
