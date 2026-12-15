@@ -7,6 +7,7 @@ Repo này chỉ chứa thông tin Hyundai: bảng giá, kịch bản tư vấn, 
 ## Cấu trúc
 - `thong-tin-ban-hang.md` - thông tin Page Hyundai, showroom, liên hệ công khai
 - `bang-gia/bang-gia-hyundai.md` - bảng giá, khuyến mãi, xe sẵn Hyundai
+- `tai-lieu-nha-may/hyundai-thanh-cong.md` - nguồn chính thức Hyundai Thành Công, danh mục dòng xe/phiên bản và link thông số, hình ảnh, catalogue
 - `script/script-chot-khach.md` - kịch bản tư vấn và chốt khách Hyundai
 - `script/quang-cao/` - sườn bài đăng và lịch đăng Page Hyundai
 - `quy-tac-lam-viec.md` - giọng văn, điều được hứa, điều phải hỏi trước khi đăng
