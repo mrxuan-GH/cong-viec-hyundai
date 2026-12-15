@@ -62,3 +62,5 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - SEO Facebook: đưa cụm khách hay tìm (dòng xe + Long An/Tiền Giang/TP.HCM, giá lăn bánh, trả góp) vào dòng đầu caption và hashtag địa phương; caption đủ thông tin giá, trả trước, khu vực.
 - Tự động cập nhật khuyến mãi: Xuân gửi bảng giá mới TL H thì cập nhật giá sau giảm/mức giảm/trả trước 15% vào bài chưa đăng, báo Xuân duyệt lại phần giá đã đổi; bài đã đăng giữ nguyên.
 - Đo lường hằng tuần: tổng hợp tin nhắn/số điện thoại/lượt xem theo bài, nhân bản mẫu hiệu quả, bỏ mẫu yếu; mỗi tuần chỉ đổi một yếu tố để test (giờ đăng, định dạng, tiêu đề).
+
+- Video Page Hyundai: luôn thêm nhạc nhẹ không lời âm lượng thấp và lồng tiếng tiếng Việt đọc giá/kêu gọi nhắn tin (Xuân chốt 15/12/2026). Ưu tiên mẫu thiết kế đẹp kiểu Canva/CapCut: chữ lớn rõ, hook giá giây đầu.
