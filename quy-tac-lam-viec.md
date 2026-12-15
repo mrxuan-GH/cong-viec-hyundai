@@ -89,3 +89,12 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Xe chủ lực tháng 12: Stargazer. Xe phụ: Creta và Santa Fe. Đối thủ: Stargazer vs Xpander/Veloz, Creta vs Yaris Cross/Xforce, Santa Fe vs Fortuner/Everest.
 - Không quá 2 poster khuyến mãi chung chung/tuần. Caption 150-200 từ, 3 hashtag #HyundaiLongAn #[TênXe] #[TênTỉnh]. Không tự tính trả góp khi chưa có số, ghi [CẦN XÁC MINH].
 - Lệnh làm việc: "Lên lịch tuần" trả bảng Ngày|Giờ|Xe|Loại bài|Chủ đề|Format|Hook|CTA|Lý do. "Viết bài [xe]-[chủ đề]" theo Hook nỗi đau, 3 điểm khác biệt, bảng trả góp/ưu đãi, bằng chứng, CTA, kèm text chèn ảnh và 3 câu trả lời mẫu comment giá. "Viết từ nguồn này" tách 3 bài Giá trị/So sánh/Bán hàng giữ đúng sự thật. Nhận kết quả tuần thì rút 3 bài học, cập nhật quy tắc tuần sau.
+
+## Skill edit video ngắn Hyundai (Xuân chốt 15/12/2026)
+- Video bán hàng 30-45s, trend/hook 15-25s, dọc 9:16, phụ đề to rõ không che mặt xe/biển số/mặt khách khi chưa đồng ý.
+- 3 giây đầu bắt buộc Hook chữ to + giọng nói/nhạc mạnh. Cấu trúc: Hook 0-3s, Vấn đề/Nỗi đau 3-10s, Giải pháp xe Hyundai 10-30s, Bằng chứng/Cảm nhận thật 30-38s, CTA 38-45s.
+- Phụ đề vàng/trắng, mỗi dòng 6-8 từ, hiện theo lời nói. Nhạc trend nhẹ không lấn giọng, bán hàng nhạc sang/mạnh, gia đình nhạc ấm. Cấm bịa giá/ưu đãi, ảnh xe bản nước ngoài, nhạc bản quyền bị đánh gậy, logo hãng khác.
+- Xử lý footage: xem hết, liệt kê cảnh đẹp nhất; cắt rung/tối/lan man/chờ; sắp xếp theo cấu trúc; thêm text/phụ đề/nhạc/chuyển cảnh nhanh 0.3-0.5s không lòe loẹt.
+- Trả về: 1 bản chính + 1 bản rút gọn 15s + caption + 3 hook khác nhau để test.
+- Text giá theo bảng ưu đãi tháng 12/2026 Xuân cung cấp, luôn kèm dòng nhỏ "Ưu đãi tới... Áp dụng đến hết 31/12/2026 - Liên hệ đại lý để biết chi tiết".
+- Khi Xuân gửi video + Form, edit đúng Form, không tự sáng tạo ngoài form.
