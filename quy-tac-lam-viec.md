@@ -70,3 +70,5 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Giọng lồng tiếng chốt 15/12/2026: nữ tiếng Việt Glad Kite (avocado_v2:vd3_vd2_r8_rep5k_3492_v068_28k_g5k), tốc độ 92, lời thoại tự nhiên kiểu người bán (anh chị ơi, ạ, câu ngắn). Nam trầm dùng cho xe cao cấp khi cần.
 
 - Khung giờ đăng Page Hyundai (nghiên cứu 15/12/2026): ngành ô tô VN đỉnh 07:00-08:15 và 20:00-21:45, tốt Thứ 3-5 và sáng cuối tuần; Reels đăng sớm hơn giờ cao điểm 30-45 phút (18:45-19:15 cho đỉnh tối, 11:15-11:30 cho đỉnh trưa); bài ảnh/giá đăng 11:45 hoặc 20:00. Tuần đầu test luân phiên các khung này, đo tin nhắn/SĐT rồi chốt giờ vàng riêng của Page.
+
+- Nhịp đăng Page Hyundai chốt 15/12/2026: mỗi ngày 2 bài viết/ảnh + 2 video/Reels. Khung giờ: 07:30 ảnh giá/hỏi đáp, 11:30 Reels trước đỉnh trưa, 19:00 Reels trước đỉnh tối, 20:30 ảnh so sánh/câu hỏi bình luận.
