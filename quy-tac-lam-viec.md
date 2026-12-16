@@ -98,3 +98,5 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Trả về: 1 bản chính + 1 bản rút gọn 15s + caption + 3 hook khác nhau để test.
 - Text giá theo bảng ưu đãi tháng 12/2026 Xuân cung cấp, luôn kèm dòng nhỏ "Ưu đãi tới... Áp dụng đến hết 31/12/2026 - Liên hệ đại lý để biết chi tiết".
 - Khi Xuân gửi video + Form, edit đúng Form, không tự sáng tạo ngoài form.
+
+- **SỬA 16/12/2026 (Mr.LAX): Stargazer Cao cấp ưu đãi lên tới 58 triệu, KHÔNG phải 138 triệu. Con số 138 triệu trong chương trình chung không được áp cho bản Cao cấp khi chưa có xác nhận riêng theo phiên bản.**
