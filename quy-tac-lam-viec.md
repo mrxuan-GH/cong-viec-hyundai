@@ -85,7 +85,7 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 
 ## Bộ quy tắc chi tiết Xuân chốt 15/12/2026 (ưu đãi cuối năm đến 31/12/2026)
 - Đại lý Hyundai Long An, khu vực Long An/Tiền Giang/TP.HCM, Hotline/Zalo 0937.863.862, Số 24 QL1A Khu TTHCT Phường Long An Tỉnh Tây Ninh. Mục tiêu Lead Inbox báo giá lăn bánh + đăng ký lái thử, không chạy like ảo.
-- Ưu đãi tối đa hãng+đại lý Xuân cung cấp: Grand i10 tới 50tr, Accent tới 59tr, Venue tới 28tr, Creta tới 84tr, Stargazer tới 138tr, Tucson tới 79tr, Santa Fe tới 220tr, Palisade tới 68tr. Khi viết ghi "Ưu đãi tới... liên hệ đại lý để biết chi tiết theo phiên bản và tỉnh lăn bánh", không ghi giá lăn bánh cố định. Lưu ý số ưu đãi này khác mức giảm trong bảng giá Tiền Giang 12/2026, cần đối chiếu phiên bản cụ thể trước khi đăng giá sau giảm.
+- Ưu đãi tối đa hãng+đại lý Xuân cung cấp: Grand i10 tới 50tr, Accent tới 59tr, Venue tới 28tr, Creta tới 84tr, Stargazer Cao cấp lên tới 58tr, Tucson tới 79tr, Santa Fe tới 220tr, Palisade tới 68tr. Khi viết ghi "Ưu đãi tới... liên hệ đại lý để biết chi tiết theo phiên bản và tỉnh lăn bánh", không ghi giá lăn bánh cố định. Lưu ý số ưu đãi này khác mức giảm trong bảng giá Tiền Giang 12/2026, cần đối chiếu phiên bản cụ thể trước khi đăng giá sau giảm.
 - Xe chủ lực tháng 12: Stargazer. Xe phụ: Creta và Santa Fe. Đối thủ: Stargazer vs Xpander/Veloz, Creta vs Yaris Cross/Xforce, Santa Fe vs Fortuner/Everest.
 - Không quá 2 poster khuyến mãi chung chung/tuần. Caption 150-200 từ, 3 hashtag #HyundaiLongAn #[TênXe] #[TênTỉnh]. Không tự tính trả góp khi chưa có số, ghi [CẦN XÁC MINH].
 - Lệnh làm việc: "Lên lịch tuần" trả bảng Ngày|Giờ|Xe|Loại bài|Chủ đề|Format|Hook|CTA|Lý do. "Viết bài [xe]-[chủ đề]" theo Hook nỗi đau, 3 điểm khác biệt, bảng trả góp/ưu đãi, bằng chứng, CTA, kèm text chèn ảnh và 3 câu trả lời mẫu comment giá. "Viết từ nguồn này" tách 3 bài Giá trị/So sánh/Bán hàng giữ đúng sự thật. Nhận kết quả tuần thì rút 3 bài học, cập nhật quy tắc tuần sau.
@@ -99,4 +99,4 @@ Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung
 - Text giá theo bảng ưu đãi tháng 12/2026 Xuân cung cấp, luôn kèm dòng nhỏ "Ưu đãi tới... Áp dụng đến hết 31/12/2026 - Liên hệ đại lý để biết chi tiết".
 - Khi Xuân gửi video + Form, edit đúng Form, không tự sáng tạo ngoài form.
 
-- **SỬA 16/12/2026 (Mr.LAX): Stargazer Cao cấp ưu đãi lên tới 58 triệu, KHÔNG phải 138 triệu. Con số 138 triệu trong chương trình chung không được áp cho bản Cao cấp khi chưa có xác nhận riêng theo phiên bản.**
+- **SỬA 16/12/2026 (Mr.LAX): Stargazer Cao cấp ưu đãi lên tới 58 triệu. Thông tin ưu đãi Stargazer cũ đã bị Mr.LAX hủy, bỏ qua/xóa, không dùng lại cho bất kỳ phiên bản Stargazer nào khi chưa có xác nhận mới.**
