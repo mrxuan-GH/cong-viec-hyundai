@@ -36,3 +36,6 @@
 - Palisade Hybrid Calligraphy Đỏ: 15 (`palisade-hybrid-calligraphy-do`, nội thất nâu, cửa sổ trời)
 - Tổng kho cập nhật: 279 ảnh JPG.
 - Santa Fe Calligraphy 2.5 Turbo Trắng: 30 ảnh showroom Hyundai Long An (TL H, nhận 15/12/2026), thư mục santafe-calligraphy-2-5-turbo-trang/
+
+- Bổ sung 21/12/2026: Mr.LAX gửi 31 ảnh Santa Fe Calligraphy Trắng showroom Hyundai Long An (ngoại thất trước 3/4, sau, nội thất, chi tiết), đã lưu local `cong-viec-hyundai-media/santafe-calligraphy-trang/`. Ảnh quảng cáo cuối năm dùng ảnh thật Santa Fe/Tucson/Creta TL H.
+- Thiết kế ảnh quảng cáo: dùng Canva (đã kết nối), nền navy, vàng kim, chữ giá vàng sáng in đậm cỡ lớn, giá làm tròn, ghi rõ từng dòng, tránh từ vi phạm Facebook. Cụm thuế an toàn: “Ưu đãi thuế, phí cuối năm — inbox báo giá lăn bánh theo tỉnh” (chưa hứa % trước bạ khi chưa xác nhận).
