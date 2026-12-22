@@ -1,0 +1,27 @@
+NGHIÊN CỨU NHU CẦU KHÁCH HÀNG QUAN TÂM HYUNDAI PALISADE
+Ngày lập: 22/12/2026
+Nguồn đính kèm/kèm theo: ThongTin_Palisade.txt, file từ khóa tải về từ Google Trends/Keyword Tool (nếu có), từ khóa Google gợi ý Mr.LAX note: có bền không, giá, rộng không.
+Cách làm bắt buộc: đính kèm file thông tin sản phẩm + các file từ khóa tải về được (CSV/Excel từ Google Trends, Keyword Tool) khi nghiên cứu, chọn lọc nhu cầu, gom nhóm, liệt kê từ khóa đại diện, ngắn gọn.
+
+PROMPT MẪU ĐỂ DÙNG LẠI
+"Tôi đang nghiên cứu nhu cầu của khách hàng quan tâm dòng xe [TÊN XE] (thông tin trong file đính kèm). Tôi có tìm các từ khóa trên Google liên quan dòng xe này, để trong các file đính kèm. Tôi còn note được các từ khóa từ google gợi ý: [liệt kê từ khóa note]. Hãy chọn lọc và trình bày các nhu cầu mà người tìm quan tâm khi tìm liên quan dòng xe trên. Có thể gom theo nhóm và liệt kê từ khóa đại diện là được. Ngắn gọn thôi. Tạo ra file .txt trình bày."
+
+KẾT QUẢ PALISADE - NHU CẦU KHÁCH HÀNG THEO NHÓM TỪ KHÓA
+1. Giá và mua xe: giá hyundai palisade, palisade giá, giá lăn bánh palisade, palisade 2026 giá, trả góp palisade.
+   Nhu cầu: biết giá thật, lăn bánh theo tỉnh, tiền trả trước/hằng tháng, ưu đãi cuối năm.
+2. Mẫu mới/năm sản xuất: hyundai palisade 2026, palisade 2026 all new, palisade 2027.
+   Nhu cầu: chờ bản mới hay mua bản hiện tại, khác gì, khi nào về, giá chênh bao nhiêu.
+3. Rộng rãi/7 chỗ: palisade rộng không, palisade 7 chỗ, hàng ghế 3 palisade, cốp palisade.
+   Nhu cầu: chở gia đình 7 người có thoải mái không, ghế 3 người lớn ngồi được không, đi Tết/du lịch để đồ đủ không.
+4. Độ bền/vận hành: palisade có bền không, palisade hybrid bền không, chi phí bảo dưỡng palisade, palisade hao xăng không.
+   Nhu cầu: xe Hàn cỡ lớn dùng lâu có ổn không, hybrid tiết kiệm thật không, bảo hành/bảo dưỡng tốn bao nhiêu.
+5. So sánh lựa chọn: palisade vs santafe, tucson hybrid, mazda cx90, subaru forester.
+   Nhu cầu: cùng tiền nên lên Palisade hay Santa Fe/Tucson Hybrid, khác biệt kích thước/trang bị/giá.
+6. Trang bị/an toàn: palisade prestige, palisade exclusive, palisade hybrid, camera 360, ghế massage/thông gió tùy phiên bản.
+   Nhu cầu: bản nào đáng tiền, trang bị cho gia đình/chủ doanh nghiệp, an toàn đường dài.
+
+GỢI Ý DÙNG VIẾT QUẢNG CÁO
+- Hook giá: "Palisade giảm tới 79 triệu, từ 1.220 triệu, lăn bánh Long An bao nhiêu?"
+- Hook rộng: "7 chỗ Palisade hàng ghế 3 người lớn ngồi thật có rộng không?"
+- Hook bền/hybrid: "Palisade Hybrid có bền và tiết kiệm như khách đang tìm không?"
+Mỗi bài chọn 1 nhóm nhu cầu, 1 thông điệp, 1 CTA inbox BÁO GIÁ/lái thử. Giá sau giảm chưa phải lăn bánh, đối chiếu bảng giá TL H và gửi Mr.LAX duyệt.
