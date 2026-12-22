@@ -1,0 +1,41 @@
+THÔNG TIN XE HYUNDAI ACCENT - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/san-pham (trang ACCENT, mục Thông số)
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng. Chưa có thì hỏi lại, không tự đặt số. Giá sau giảm không phải giá lăn bánh.
+- Không so sánh tiêu cực với hãng khác.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước.
+
+1. TỔNG QUAN
+- Sedan hạng B, 5 chỗ, thế hệ hoàn toàn mới. 4 phiên bản: 1.5 MT, 1.5 AT, 1.5 AT Đặc biệt, 1.5 AT Cao cấp.
+- Kích thước 4.535 x 1.765 x 1.485 mm, cơ sở 2.670 mm, gầm 165 mm, bình xăng 45 L.
+
+2. ĐỘNG CƠ - VẬN HÀNH
+- SmartStream G1.5, 1.497 cc, 115 PS/6.300 vòng/phút, 144 Nm/4.500 vòng/phút.
+- Hộp số sàn 6 cấp (MT) hoặc CVT (AT), cầu trước, 3 chế độ lái Normal/Eco/Sport (bản AT).
+- Tiêu thụ kết hợp: MT 5,89; AT 5,79; Đặc biệt 5,76; Cao cấp 5,81 L/100 km.
+- Lốp 185/55R15 (MT/AT/Đặc biệt), Cao cấp 205/55R16 vành hợp kim 16 inch.
+
+3. NGOẠI THẤT - NỘI THẤT
+- Đèn Halogen Projector (MT/AT), LED (Đặc biệt/Cao cấp), đèn định vị LED từ bản Đặc biệt.
+- Màn hình thông tin 3,5 inch (MT), kỹ thuật số 10,25 inch (AT trở lên); giải trí cảm ứng 8 inch từ bản AT; loa 4 (MT/AT), 6 (Đặc biệt/Cao cấp).
+- Điều hòa tự động, sạc không dây, tựa tay hàng ghế sau: bản Cao cấp.
+
+4. AN TOÀN
+- Túi khí: MT/AT 2, Đặc biệt 4, Cao cấp 6. ABS, EBD, BA, ESC, Immobilizer cả 4 bản.
+- Hyundai SmartSense (FCA, LKA/LFA, BCA, RCCA, HBA): chỉ bản Cao cấp, ghi rõ khi viết.
+
+5. GỢI Ý KHÁCH
+- Gia đình trẻ, chạy dịch vụ: rộng nhất nhì hạng B, gầm 165 mm, tiêu thụ dưới 6 L/100 km kết hợp, bản Cao cấp đủ SmartSense.
+
+--------------------------------------------------------------------------------
+BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước.
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.

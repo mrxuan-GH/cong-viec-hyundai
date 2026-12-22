@@ -1,0 +1,38 @@
+THÔNG TIN XE HYUNDAI GRAND i10 - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/new-grand-i10?attr=thong-so ; Sedan: https://hyundai.thanhcong.vn/new-grand-i10-sedan?attr=thong-so
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng. Chưa có thì hỏi lại, không tự đặt số. Giá sau giảm không phải giá lăn bánh.
+- Không so sánh tiêu cực với hãng khác.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước.
+
+1. TỔNG QUAN
+- Hatchback 5 chỗ và Sedan 5 chỗ. Mỗi dáng 3 phiên bản: 1.2MT Tiêu chuẩn, 1.2AT Tiêu chuẩn, 1.2AT.
+- Hatchback: 3.815 x 1.680 x 1.520 mm. Sedan: 3.995 x 1.680 x 1.520 mm. Cơ sở 2.450 mm, gầm 157 mm, bình xăng 37 L.
+
+2. ĐỘNG CƠ - VẬN HÀNH
+- Kappa 1.2 MPI, 1.197 cc, 83 PS/6.000 vòng/phút, 114 Nm/4.000 vòng/phút, CVVT.
+- Hộp số sàn 5 cấp (MT) hoặc tự động 4 cấp (AT), dẫn động cầu trước, trợ lực lái điện.
+- Tiêu thụ kết hợp Hatchback: MT 5,2; AT Tiêu chuẩn 5,8; AT 5,77 L/100 km. Sedan: MT 5,34; AT 5,8 L/100 km.
+
+3. NGOẠI THẤT - NỘI THẤT
+- Đèn Halogen Projector, đèn định vị LED, cụm đèn hậu LED, gương chỉnh/gập điện có sấy (tùy bản), vành 15 inch bản AT (lốp 175/60R15), bản MT lốp 165/70R14 vành thép.
+- Màn hình giải trí 8 inch Apple CarPlay/Android Auto có dây, màn hình thông tin 3,5 inch (tùy bản), điều hòa chỉnh cơ, cửa gió hàng ghế sau, 4 loa.
+
+4. AN TOÀN
+- Túi khí: MT Tiêu chuẩn 1, AT Tiêu chuẩn 2, AT 4. Cảm biến lùi, ABS/EBD/BA, ESC, HAC, TPMS tùy phiên bản theo bảng HTV.
+
+5. GỢI Ý KHÁCH
+- Mua xe đầu tiên, đi phố, chạy dịch vụ tính chi phí: nhỏ gọn dễ đỗ, máy 1.2 tiết kiệm, Sedan cốp riêng tiện chở đồ.
+
+--------------------------------------------------------------------------------
+BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước.
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.

@@ -1,0 +1,48 @@
+THÔNG TIN XE HYUNDAI STARGAZER - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/stargazer?attr=thong-so
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng. Chưa có thì hỏi lại, không tự đặt số. Giá sau giảm không phải giá lăn bánh.
+- Lưu ý tên phiên bản: trang HTV ghi Tiêu chuẩn / Đặc Biệt / Cao Cấp; bảng giá TL H 12/2026 có thêm tên Stargazer X, X Cao cấp và các bản 2026. Khi viết giá phải đối chiếu đúng tên phiên bản trong bảng giá mới nhất, không tự ghép giá bản này sang bản khác.
+- Không so sánh tiêu cực với hãng khác.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước.
+
+1. TỔNG QUAN
+- MPV 7 chỗ, 3 hàng ghế. 3 phiên bản trên trang HTV: Tiêu chuẩn, Đặc Biệt, Cao Cấp.
+- Kích thước: Tiêu chuẩn 4.460 x 1.780 x 1.695 mm; Đặc Biệt/Cao Cấp 4.575 x 1.780 x 1.710 mm. Cơ sở 2.780 mm.
+- Khoảng sáng gầm: Tiêu chuẩn 185 mm; Đặc Biệt 195 mm; Cao Cấp 205 mm. Bình nhiên liệu 40 L.
+
+2. ĐỘNG CƠ - VẬN HÀNH (chung cả 3 phiên bản)
+- SmartStream G1.5, 1.497 cc, 115 PS/6.300 vòng/phút, 144 Nm/4.500 vòng/phút, hộp số CVT, dẫn động cầu trước.
+- Tiêu thụ kết hợp HTV công bố: Tiêu chuẩn 6,51; Đặc Biệt 6,46; Cao Cấp 6,45 L/100 km.
+- Lốp: Tiêu chuẩn/Đặc Biệt 205/55R16, vành 16 inch; Cao Cấp 205/50R17, vành 17 inch 2 tone.
+- Phanh trước/sau: Tiêu chuẩn/Đặc Biệt Đĩa/Tang trống; Cao Cấp Đĩa/Đĩa.
+
+3. NGOẠI THẤT - NỘI THẤT
+- Đèn chiếu sáng: Tiêu chuẩn Halogen; Đặc Biệt/Cao Cấp LED, đèn tự động bật/tắt, LED định vị ban ngày trung tâm.
+- Đặc Biệt/Cao Cấp: vô lăng bọc da, ghế da-nỉ, cửa gió hàng ghế sau, màn hình đa thông tin LCD 10,25 inch, màn hình giải trí 10,25 inch, 6 loa, Smartkey khởi động nút bấm + đề nổ từ xa, 4 chế độ lái Normal-Eco-Sport-Smart, camera lùi.
+- Cao Cấp thêm: điều hòa tự động, phanh tay điện tử EPB + Auto Hold, cảm biến trước.
+- Tiêu chuẩn: ghế nỉ, màn hình Analog + LCD 3,5 inch, 4 loa, không có màn hình giải trí theo bảng HTV.
+
+4. AN TOÀN
+- Chung: ABS, EBD, BA, cảm biến sau, ISOFIX.
+- Đặc Biệt/Cao Cấp thêm: ESC, HAC, TCS, điều khiển hành trình, giới hạn tốc độ MSLA.
+- Cao Cấp thêm gói hỗ trợ lái: SCC, FCA, HBA, BCA, ROA, SEW, RCCA, LVDA, LKA, LFA.
+- Túi khí: Tiêu chuẩn/Đặc Biệt 2; Cao Cấp 6.
+
+5. GỢI Ý KHÁCH
+- Gia đình đông người, ba thế hệ: 7 chỗ, cơ sở 2.780 mm, cửa gió hàng ghế sau (Đặc Biệt/Cao Cấp).
+- Chạy dịch vụ/gia đình kết hợp: tiêu thụ kết hợp từ 6,45 L/100 km (Cao Cấp theo HTV), gầm Cao Cấp 205 mm.
+- Khách thích an toàn công nghệ: chỉ bản Cao Cấp mới có SCC/FCA/BCA/LKA-LFA và 6 túi khí, phải ghi rõ phiên bản.
+
+--------------------------------------------------------------------------------
+BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước.
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.

@@ -1,0 +1,46 @@
+THÔNG TIN XE HYUNDAI SANTA FE - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/san-pham/santa-fe?attr=thong-so
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng. Chưa có thì hỏi lại, không tự đặt số. Giá sau giảm không phải giá lăn bánh.
+- Không so sánh tiêu cực với hãng khác.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước.
+
+1. TỔNG QUAN
+- SUV hạng D. 5 phiên bản: Exclusive, Prestige, Calligraphy 2.5 (7 chỗ), Calligraphy 2.5 Turbo (6 chỗ), Hybrid (7 chỗ).
+- Kích thước chung 4.830 x 1.900 x 1.770 mm, cơ sở 2.815 mm, gầm 177 mm, bình nhiên liệu 67 L.
+
+2. ĐỘNG CƠ - VẬN HÀNH
+- Exclusive/Prestige/Calligraphy 2.5: Smartstream G2.5, 2.497 cc, 194 PS/6.100, 246 Nm/4.000, 8 AT. Exclusive cầu trước; Prestige/Calligraphy HTRAC.
+- Calligraphy 2.5 Turbo: Smartstream G2.5 Turbo, 281 PS/5.800, 422 Nm/1.700-4.500, 8 DCT, HTRAC.
+- Hybrid: Smartstream G1.6 T-GDi + mô-tơ điện, kết hợp 235 PS, 367 Nm, 6 AT, HTRAC.
+- Tiêu thụ kết hợp: Exclusive 8,31; Prestige 8,75; Calligraphy 2.5 8,72; Calligraphy Turbo 9,57; Hybrid 6,37 L/100 km.
+- Lốp/vành: Exclusive 235/60R18; Prestige/Hybrid 255/45R20; Calligraphy/Calligraphy Turbo 245/45R21.
+
+3. NGOẠI THẤT - NỘI THẤT
+- Chung: đèn LED Projector, LED định vị ban ngày, gương chỉnh/gập điện có sấy, cốp điện, vô lăng bọc da, cần số điện tử sau vô lăng, màn hình giải trí 12,3 inch Apple CarPlay/Android Auto không dây, điều hòa tự động 2 vùng, cửa gió + rèm hàng ghế sau, EPB + Auto Hold, Smartkey đề nổ từ xa.
+- Prestige trở lên: cửa sổ trời đôi + giá nóc, màn hình đa thông tin 12,3 inch, 12 loa Bose, sạc không dây 2 vùng, HUD, sưởi/làm mát ghế trước, sưởi hàng ghế 2, sưởi vô lăng.
+- Calligraphy/Calligraphy Turbo: ghế da Nappa. Exclusive/Prestige/Hybrid: ghế da.
+- Exclusive: màn hình đa thông tin 4,2 inch, 6 loa, sạc không dây 1 vùng.
+
+4. AN TOÀN
+- Chung: ABS, EBD, BA, ESC, TCS, HAC, DBC, TPMS, VSM, cảm biến trước/sau, 6 túi khí.
+- Prestige trở lên: camera 360, SCC, FCA, BCA, RCCA, LKA, LFA, đèn pha tự động thích ứng, BVM hiển thị điểm mù.
+- Exclusive: camera lùi, điều khiển hành trình thường.
+
+5. GỢI Ý KHÁCH
+- Gia đình khá giả, doanh nhân: Calligraphy da Nappa, Bose 12 loa, HUD, cửa sổ trời đôi.
+- Thích sức mạnh: Calligraphy Turbo 281 PS, 422 Nm, 8 DCT, HTRAC, 6 chỗ.
+- Tính chi phí xăng: Hybrid kết hợp 6,37 L/100 km theo HTV, vẫn HTRAC 7 chỗ.
+
+--------------------------------------------------------------------------------
+BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước.
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.

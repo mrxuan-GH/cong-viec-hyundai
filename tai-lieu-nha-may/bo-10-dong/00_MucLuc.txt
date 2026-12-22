@@ -1,0 +1,5 @@
+BỘ FILE HYUNDAI 10 DÒNG — Cập nhật 22/12/2026
+
+Mỗi dòng 2 file txt: ThongTin (thông số nguồn HTV) + DoiTuong (khách hàng Long An).
+Grand i10, Accent, Elantra, Venue, Creta, Tucson, Santa Fe, Stargazer, Custin, Palisade.
+Giá/ưu đãi không nằm trong bộ này: lấy từ bảng giá TL H mới nhất anh xác nhận. Giá sau giảm chưa phải giá lăn bánh.

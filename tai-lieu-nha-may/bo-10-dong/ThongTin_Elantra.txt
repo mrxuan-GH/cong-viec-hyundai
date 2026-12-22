@@ -1,0 +1,41 @@
+THÔNG TIN XE HYUNDAI ELANTRA - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/elantra?attr=noi-that (trang ELANTRA, mục Thông số)
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng. Chưa có thì hỏi lại, không tự đặt số. Giá sau giảm không phải giá lăn bánh.
+- Không so sánh tiêu cực với hãng khác.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước.
+
+1. TỔNG QUAN
+- Sedan hạng C, 5 chỗ, thế hệ thứ 7, thiết kế Sensuous Sportiness. 4 phiên bản: 1.6 AT Tiêu chuẩn, 1.6 AT, 2.0 AT, N Line.
+- Kích thước 4.675 x 1.825 x 1.440 mm, cơ sở 2.720 mm, gầm 150 mm, bình xăng 47 L.
+
+2. ĐỘNG CƠ - VẬN HÀNH
+- 1.6 AT: Gamma 1.6 MPI, 1.591 cc, 128 PS/6.300, 155 Nm/4.850, hộp số 6 AT.
+- 2.0 AT: Smartstream G2.0, 1.999 cc, 159 PS/6.200, 192 Nm/4.500, hộp số 6 AT.
+- N Line: Smartstream 1.6 T-GDi, 1.598 cc, 204 PS/6.000, 265 Nm/1.500-4.500, hộp số 7 DCT.
+- Cầu trước. Tiêu thụ hỗn hợp: 1.6 AT 7,0; 2.0 AT 7,0; N Line 5,83 L/100 km (theo bảng HTV).
+- Lốp/vành: Tiêu chuẩn 195/65R15 15 inch; 1.6 AT 205/55R16 16 inch; 2.0 AT 225/45R17 17 inch; N Line 235/40R18 18 inch.
+
+3. NGOẠI THẤT - NỘI THẤT
+- Đèn Bi-Halogen Projector (Tiêu chuẩn), LED Projector/LED (bản trên), đèn hậu LED tùy bản.
+- Màn hình thông tin và giải trí 10,25 inch (tùy bản), khoang lái hướng người lái, màn hình nghiêng 10 độ.
+- N Line: vô lăng 3 chấu chỉ đỏ, ghế da thể thao, cần số thể thao.
+
+4. AN TOÀN
+- Túi khí: Tiêu chuẩn 2, các bản còn lại 6. Camera lùi, cảm biến trước/sau, ABS/EBD/BA, ESC tùy phiên bản.
+
+5. GỢI Ý KHÁCH
+- Khách thích lái, sedan C rộng: N Line 204 PS mạnh nhất dòng, bản 2.0 cân bằng tiện nghi, bản 1.6 tiết kiệm chi phí đầu vào.
+
+--------------------------------------------------------------------------------
+BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước.
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.

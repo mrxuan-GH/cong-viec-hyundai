@@ -1,0 +1,106 @@
+THÔNG TIN XE HYUNDAI CRETA - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/san-pham/new-creta?attr=thong-so (mục Thông số, So sánh các phiên bản)
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: khi nhắc trang bị cao cấp, ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi tháng lấy từ bảng giá và chương trình HTV đại lý cung cấp riêng. Chưa có thì hỏi lại, không tự đặt số.
+- Không so sánh tiêu cực với hãng khác. Muốn so sánh thì nêu điểm mạnh của Creta bằng số liệu.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước; hình ảnh, thông số trên website có thể khác thực tế.
+
+--------------------------------------------------------------------------------
+1. TỔNG QUAN
+--------------------------------------------------------------------------------
+- Tên chính thức: Hyundai CRETA (viết tắt trong bài: Creta).
+- Dòng xe: SUV đô thị, 5 chỗ, 2 hàng ghế.
+- 4 phiên bản: 1.5 Tiêu Chuẩn, 1.5 Đặc Biệt, 1.5 Cao Cấp, 1.5 N Line.
+- Điểm nhận diện: khoảng sáng gầm 200 mm, màn hình kép 10,25 inch (tùy phiên bản), gói an toàn Hyundai SmartSense (tùy phiên bản), bản N Line mâm 18 inch phong cách thể thao.
+
+--------------------------------------------------------------------------------
+2. ĐỘNG CƠ - VẬN HÀNH (chung cho cả 4 phiên bản)
+--------------------------------------------------------------------------------
+- Động cơ xăng Smartstream G1.5, 1.497 cc: 115 PS / 6.300 vòng/phút, 144 Nm / 4.500 vòng/phút
+- Hộp số CVT, dẫn động cầu trước (FWD)
+- Phanh trước/sau: Đĩa/Đĩa; treo trước MacPherson, treo sau thanh cân bằng
+- Bình nhiên liệu: 40 L
+- Mức tiêu thụ nhiên liệu HTV công bố (L/100 km):
+  + Tiêu Chuẩn: kết hợp 6,55; đô thị 8,44; ngoài đô thị 5,46
+  + Đặc Biệt: kết hợp 6,07; đô thị 8,25; ngoài đô thị 4,80
+  + Cao Cấp: kết hợp 6,27; đô thị 8,60; ngoài đô thị 4,92
+  + N Line: kết hợp 6,45; đô thị 8,92; ngoài đô thị 4,99
+- Chế độ lái, lẫy chuyển số sau vô lăng: tùy phiên bản (Cao Cấp/N Line theo bảng so sánh HTV)
+
+--------------------------------------------------------------------------------
+3. KÍCH THƯỚC
+--------------------------------------------------------------------------------
+- Cả 4 phiên bản: dài x rộng x cao 4.330 x 1.790 x 1.660 mm
+- Chiều dài cơ sở: 2.610 mm · Khoảng sáng gầm: 200 mm
+- Lốp: Tiêu Chuẩn/Đặc Biệt/Cao Cấp 215/60R17, mâm 17 inch; N Line 215/55R18, mâm 18 inch
+
+--------------------------------------------------------------------------------
+4. NGOẠI THẤT
+--------------------------------------------------------------------------------
+- Cả 4 bản: đèn LED định vị ban ngày, đèn pha tự động, gương chỉnh điện gập điện, ăng-ten vây cá
+- Đèn chiếu sáng: Tiêu Chuẩn Halogen Projector; Đặc Biệt/Cao Cấp/N Line LED
+- Đèn định vị trung tâm, đèn hậu dạng LED: Đặc Biệt/Cao Cấp/N Line (theo bảng so sánh HTV)
+
+--------------------------------------------------------------------------------
+5. NỘI THẤT - TIỆN NGHI
+--------------------------------------------------------------------------------
+Chung cả 4 bản
+- Vô lăng bọc da, cửa gió điều hòa hàng ghế sau
+- Chìa khóa thông minh có chức năng khởi động từ xa
+
+Tiêu Chuẩn
+- Màn hình đa thông tin 4,2 inch, màn hình giải trí cảm ứng 8 inch, 6 loa
+- Nội thất màu Đen
+
+Đặc Biệt
+- Ghế da cao cấp, làm mát hàng ghế trước, điều hòa tự động
+- Màn hình đa thông tin Full Digital 10,25 inch, màn hình giải trí 10,25 inch, 6 loa
+- Nội thất Đen viền trắng
+
+Cao Cấp
+- Ghế da cao cấp, ghế lái chỉnh điện, làm mát hàng ghế trước, điều hòa tự động
+- Màn hình Full Digital 10,25 inch + giải trí 10,25 inch, 8 loa Bose
+- Nội thất Đen viền trắng
+
+N Line
+- Ghế da cao cấp, ghế lái chỉnh điện, làm mát hàng ghế trước, điều hòa tự động
+- Màn hình Full Digital 10,25 inch + giải trí 10,25 inch, 8 loa Bose
+- Nội thất Đen viền đỏ
+
+--------------------------------------------------------------------------------
+6. AN TOÀN
+--------------------------------------------------------------------------------
+- Chung cả 4 bản: cảm biến sau, ABS, EBD, BA, ESC, HAC, TCS, TPMS, phanh tay điện tử EPB và Auto Hold
+- Camera lùi: Tiêu Chuẩn/Đặc Biệt; Camera 360: Cao Cấp/N Line (theo bảng so sánh HTV)
+- Điều khiển hành trình (Cruise Control): Tiêu Chuẩn/Đặc Biệt
+- Hyundai SmartSense (Cao Cấp/N Line): SCC điều khiển hành trình thích ứng, FCA hỗ trợ phòng tránh va chạm phía trước, HBA đèn pha tự động thích ứng, RCCA hỗ trợ phòng tránh va chạm khi lùi, BCA hỗ trợ phòng tránh va chạm điểm mù, LKA & LFA hỗ trợ giữ và duy trì làn đường, MSLA giới hạn tốc độ (Đặc Biệt/Cao Cấp/N Line)
+- Túi khí: Tiêu Chuẩn 2; Đặc Biệt/Cao Cấp/N Line 6
+
+--------------------------------------------------------------------------------
+7. BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước (theo cổng bảo hành điện tử HTV).
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.
+
+--------------------------------------------------------------------------------
+8. GỢI Ý LỢI ÍCH THEO NHÓM KHÁCH
+--------------------------------------------------------------------------------
+- Gia đình trẻ đi phố: gầm 200 mm dễ leo lề, qua đoạn ngập nhẹ; màn hình kép 10,25 inch (tùy bản), cửa gió hàng ghế sau.
+- Người mua xe lần đầu: máy 1.5, hộp số CVT mượt, tiêu thụ kết hợp từ 6,07 L/100 km (bản Đặc Biệt theo HTV), dễ làm quen.
+- Khách thích công nghệ: SmartSense, camera 360, Bose 8 loa, làm mát ghế trước (Cao Cấp/N Line).
+- Khách thích thể thao: bản N Line mâm 18 inch, nội thất viền đỏ, lẫy chuyển số sau vô lăng.
+
+--------------------------------------------------------------------------------
+9. LƯU Ý KHI VIẾT
+--------------------------------------------------------------------------------
+- Viết đúng tên: "Hyundai CRETA" hoặc "Creta"; phiên bản "1.5 Tiêu Chuẩn", "1.5 Đặc Biệt", "1.5 Cao Cấp", "1.5 N Line".
+- Khi nhắc SmartSense, camera 360, Bose, ghế lái chỉnh điện phải ghi rõ phiên bản Cao Cấp/N Line hoặc "tùy phiên bản".
+- Mức tiêu thụ nhiên liệu ghi kèm phiên bản tương ứng, không lấy số của bản này gắn cho bản khác.
+- Giá sau giảm không phải giá lăn bánh; giá/ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng.

@@ -1,0 +1,114 @@
+THÔNG TIN XE ALL NEW PALISADE HYBRID (THẾ HỆ MỚI) - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/palisade-hybrid (các mục Nổi bật, Vận hành, Tiện nghi, An toàn, Thông số)
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+Catalogue: https://hyundai-api.thanhcong.vn/api/front/product/palisade-hybrid/catalog
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: khi nhắc trang bị cao cấp, ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi tháng lấy từ bảng giá và chương trình HTV đại lý cung cấp riêng. Chưa có thì hỏi lại, không tự đặt số.
+- HTV chưa công bố mức tiêu hao nhiên liệu, dung tích khoang hành lý, bảo hành pin hybrid và danh sách màu trên website. Không tự đưa con số cho các mục này.
+- Không so sánh tiêu cực với hãng khác. Muốn so sánh thì nêu điểm mạnh của Palisade bằng số liệu.
+
+--------------------------------------------------------------------------------
+1. TỔNG QUAN
+--------------------------------------------------------------------------------
+- Tên chính thức: All new PALISADE Hybrid (viết tắt trong bài: PALISADE Hybrid).
+- Dòng xe: SUV cỡ lớn, 7 hoặc 8 chỗ, 3 hàng ghế, máy hybrid không cần cắm sạc.
+- Slogan chính thức: "Diện mạo đẳng cấp. Vị thế xứng tầm."
+- Slogan công nghệ trên ấn phẩm HTV: "Hyundai Turbo Hybrid - Uy lực. Tinh tế."
+- Thông điệp chính thức (tiêu đề các mục trên website HTV):
+  + DIỆN MẠO ĐẲNG CẤP / VỊ THẾ XỨNG TẦM: kiểu dáng mới, kích thước mở rộng, lựa chọn số chỗ đa dạng, hệ thống hybrid thế hệ mới
+  + SẴN SÀNG CHO MỌI HÀNH TRÌNH · e-Motion Drive: êm ái, linh hoạt, tự tin
+  + THOẢI MÁI TRÊN TỪNG CÂY SỐ
+  + AN TOÀN CHỦ ĐỘNG, AN TÂM VỮNG BƯỚC
+- 3 phiên bản: Prestige Hybrid (8 chỗ), Calligraphy Hybrid (8 chỗ), Calligraphy Hybrid (7 chỗ).
+- Bản 7 chỗ: hàng 2 là hai ghế cơ trưởng. Bản 8 chỗ: hàng 2 là ghế băng.
+- HTV tổ chức Tuần lễ bàn giao xe PALISADE Hybrid tại các đại lý từ 30/10/2026.
+
+--------------------------------------------------------------------------------
+2. ĐỘNG CƠ - VẬN HÀNH (chung cho cả 3 phiên bản, trừ dẫn động)
+--------------------------------------------------------------------------------
+- Động cơ xăng Smartstream G2.5 T-GDi tăng áp, 2.497 cc: 262 PS / 5.800 vòng/phút, 353 Nm / 1.800-4.500 vòng/phút
+- Mô-tơ điện: 73 PS / 2.000-3.000 vòng/phút, 264 Nm
+- Công suất kết hợp: 334 PS; mô-men xoắn kết hợp: 460 Nm
+- Pin hybrid: 1,65 kWh. Không cần cắm sạc, đổ xăng như xe thường.
+- Hộp số tự động 6 cấp, lẫy chuyển số sau vô lăng, cần số điện tử sau vô lăng
+- Dẫn động: Prestige Hybrid cầu trước (FWD); Calligraphy Hybrid 4 bánh toàn thời gian HTRAC
+- Chế độ lái: ECO, SPORT, MY DRIVE (cả 3 bản). Chế độ địa hình Bùn - Tuyết - Cát: chỉ bản Calligraphy (HTRAC)
+- Bình nhiên liệu: 72 L
+
+--------------------------------------------------------------------------------
+3. KÍCH THƯỚC
+--------------------------------------------------------------------------------
+- Prestige Hybrid: dài x rộng x cao 5.060 x 1.980 x 1.805 mm; lốp 255/65R20, mâm 20 inch
+- Calligraphy Hybrid (7 và 8 chỗ): 5.065 x 1.980 x 1.805 mm; lốp 265/45R21, mâm 21 inch
+- Chiều dài cơ sở: 2.970 mm · Khoảng sáng gầm: 187 mm (cả 3 bản)
+
+--------------------------------------------------------------------------------
+4. NGOẠI THẤT
+--------------------------------------------------------------------------------
+- Cả 3 bản: đèn pha LED Projector, đèn chạy ban ngày LED, đèn hậu LED; gương chỉnh điện, gập điện, có sấy; cốp điện
+- Prestige Hybrid: cửa sổ trời đơn
+- Calligraphy Hybrid: cửa sổ trời đôi, giá nóc
+
+--------------------------------------------------------------------------------
+5. NỘI THẤT - TIỆN NGHI
+--------------------------------------------------------------------------------
+Chung cả 3 bản
+- Điều hòa tự động 3 vùng độc lập (cảm ứng kết hợp núm xoay), cửa gió cho hàng ghế sau, rèm cửa hàng ghế sau
+- Màn hình đa thông tin 12,3 inch và màn hình giải trí cảm ứng 12,3 inch
+- Âm thanh BOSE 14 loa
+- Sạc USB Type-C 100W, sạc không dây chuẩn Qi
+- Vô lăng bọc da
+
+Prestige Hybrid
+- Ghế da; ghế hàng 1 chỉnh điện; nhớ vị trí ghế lái; sưởi và làm mát ghế hàng trước
+
+Calligraphy Hybrid
+- Ghế da Nappa; ghế chỉnh điện cả 3 hàng
+- Nhớ vị trí ghế lái và vô lăng; massage ghế lái 3 chế độ
+- Sưởi và làm mát ghế hàng trước và hàng sau; sưởi vô lăng
+- Ghế ngả thư giãn hàng 1 và hàng 2
+- Màn hình hiển thị thông tin trên kính lái (HUD); gương chống chói tích hợp camera
+
+--------------------------------------------------------------------------------
+6. AN TOÀN
+--------------------------------------------------------------------------------
+- Hyundai SmartSense thế hệ 2.0: 5 radar và camera tầm xa (cả 3 bản)
+  + FCA thế hệ 2: hỗ trợ phòng tránh va chạm phía trước
+  + SCC: ga tự động thông minh
+  + LKA & LFA: hỗ trợ giữ làn và đi giữa làn
+  + BCA: phòng tránh va chạm điểm mù; BVM: hiển thị hình ảnh điểm mù trên màn hình
+  + RCCA: cảnh báo va chạm phương tiện cắt ngang khi lùi
+  + PCA, PCA-R: phòng tránh va chạm khi đỗ xe
+  + HBA: đèn pha tự động thích ứng; MSLA: giới hạn tốc độ
+  + SEA: hỗ trợ mở cửa an toàn
+- Camera 360 độ; cảm biến đỗ xe trước, sau và hai bên
+- Phanh tay điện tử, giữ phanh tự động (Auto Hold); ABS, EBD, BA, ESC, TCS; hỗ trợ khởi hành ngang dốc (HAC); hỗ trợ đổ đèo (DBC); cảm biến áp suất lốp (TPMS)
+- Khung gầm thép dập nóng; ISOFIX cho hàng ghế 2 và 3
+- Túi khí: Prestige Hybrid 6; Calligraphy Hybrid 7
+
+--------------------------------------------------------------------------------
+7. BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước (theo cổng bảo hành điện tử HTV).
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.
+- Bảo hành pin hybrid của PALISADE Hybrid: HTV chưa ghi trên website. Khi khách hỏi, mời khách liên hệ đại lý để được thông tin chính xác.
+
+--------------------------------------------------------------------------------
+8. GỢI Ý LỢI ÍCH THEO NHÓM KHÁCH (dùng kèm file insight-palisade.xlsx)
+--------------------------------------------------------------------------------
+- Gia đình ba thế hệ: 3 hàng ghế, 7 hoặc 8 chỗ, điều hòa 3 vùng có cửa gió hàng sau, khoang yên tĩnh. Cả nhà ba thế hệ đi chung một xe thật vui vẻ và hạnh phúc.
+- Chủ doanh nghiệp: thân xe dài hơn 5 m, mâm 21 inch, ghế cơ trưởng hàng 2 (bản Calligraphy 7 chỗ), da Nappa, HUD. Bước xuống xe đã thấy tự tin.
+- Gia đình lên đời: thế hệ mới 2026, SmartSense 2.0, màn hình 12,3 inch. Đổi một lần là yên tâm dùng lâu dài.
+- Người tính kỹ chi phí: máy hybrid 334 PS, không cần cắm sạc, đổ xăng như thường. Đi xe lớn mà đỡ lo tiền xăng hơn bản máy xăng (không nêu con số tiêu hao khi HTV chưa công bố).
+
+--------------------------------------------------------------------------------
+9. LƯU Ý KHI VIẾT
+--------------------------------------------------------------------------------
+- Viết đúng tên: "All new PALISADE Hybrid" hoặc "PALISADE Hybrid"; phiên bản "Prestige Hybrid", "Calligraphy Hybrid".
+- Ấn phẩm ưu đãi tháng 12/2026 của HTV ghi "Hyundai PALISADE" kèm ảnh xe thế hệ trước. Khi viết bài ưu đãi, hỏi lại đại lý chương trình áp dụng cho bản nào, không tự gắn ưu đãi đó cho PALISADE Hybrid.
+- Một số trang đại lý ghi tiêu hao khoảng 6,1 L/100 km và tầm đi hơn 1.000 km mỗi bình. Đây không phải số HTV công bố trên website, không dùng khi chưa có xác nhận.

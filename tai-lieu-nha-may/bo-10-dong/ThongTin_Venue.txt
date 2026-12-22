@@ -1,0 +1,43 @@
+THÔNG TIN XE HYUNDAI VENUE - NGUỒN DỮ LIỆU CHO AI VIẾT NỘI DUNG
+================================================================================
+Cập nhật: 12/2026. Nguồn chính: website chính thức Hyundai Thành Công Việt Nam (HTV)
+https://hyundai.thanhcong.vn/san-pham/venue?attr=thong-so
+Ứng dụng Hyundai Me: https://hyundai.thanhcong.vn/dich-vu-cskh/ung-dung-hyundai-me
+Bảo hành: https://baohanhdientu.hyundai.thanhcong.vn/
+
+HƯỚNG DẪN CHO AI KHI DÙNG FILE NÀY
+- Chỉ dùng thông số, trang bị ghi trong file này. Không tự thêm tính năng, con số không có ở đây.
+- Trang bị khác nhau giữa các phiên bản: ghi rõ phiên bản hoặc thêm "tùy phiên bản".
+- Giá và ưu đãi KHÔNG lấy từ file này. Giá, ưu đãi lấy từ bảng giá TL H đại lý xác nhận riêng. Chưa có thì hỏi lại, không tự đặt số. Giá sau giảm không phải giá lăn bánh.
+- Không so sánh tiêu cực với hãng khác.
+- HTV có quyền thay đổi thông số, trang thiết bị mà không cần báo trước.
+
+1. TỔNG QUAN
+- SUV hạng A, 5 chỗ. 2 phiên bản: 1.0 T-GDi và 1.0 T-GDi Đặc biệt.
+- Kích thước 3.995 x 1.770 x 1.645 mm, cơ sở 2.500 mm, gầm 195 mm, bình nhiên liệu 45 L.
+- Lốp 215/60R16, vành hợp kim 16 inch cả 2 bản.
+
+2. ĐỘNG CƠ - VẬN HÀNH (chung cả 2 phiên bản)
+- Kappa 1.0 T-GDi, 998 cc, 120 PS/6.000 vòng/phút, 172 Nm/1.500-4.000 vòng/phút, hộp số 7 DCT, dẫn động cầu trước.
+- Tiêu thụ kết hợp HTV công bố: 1.0 T-GDi 5,67; Đặc biệt 5,77 L/100 km.
+
+3. NGOẠI THẤT - NỘI THẤT
+- Chung: đèn ban ngày LED, đèn hậu LED, đèn pha tự động, gương chỉnh/gập điện, ăng-ten vây cá, vô lăng bọc da chỉnh 4 hướng, màn hình giải trí 8 inch có định vị, 6 loa, cửa gió + cổng sạc USB hàng ghế 2, Smartkey đề nổ từ xa.
+- Đèn pha: 1.0 T-GDi Bi-Halogen; Đặc biệt Bi-LED, thêm giá nóc, cửa sổ trời.
+- Ghế/điều hòa: 1.0 T-GDi ghế nỉ, điều hòa chỉnh cơ; Đặc biệt ghế da pha nỉ, điều hòa tự động 1 vùng, màn hình đa thông tin kỹ thuật số.
+
+4. AN TOÀN
+- Chung: camera lùi, cảm biến lùi, TPMS, ABS, EBD, BA, ESC, chống trộm Immobilizer.
+- Đặc biệt thêm: điều khiển hành trình, giới hạn tốc độ MSLA.
+- Túi khí: 1.0 T-GDi 2; Đặc biệt 6.
+
+5. GỢI Ý KHÁCH
+- Mua xe lần đầu, đi phố Long An - TP.HCM: xe gọn dưới 4 m, gầm 195 mm, máy turbo 120 PS.
+- Gia đình trẻ 4-5 người: SUV gầm cao, cửa gió hàng ghế sau, tiêu thụ kết hợp từ 5,67 L/100 km theo HTV.
+- Thích trang bị: bản Đặc biệt có cửa sổ trời, Bi-LED, 6 túi khí, điều hòa tự động, phải ghi rõ phiên bản.
+
+--------------------------------------------------------------------------------
+BẢO HÀNH
+--------------------------------------------------------------------------------
+- Xe du lịch Hyundai do HTV sản xuất, lắp ráp: 60 tháng (5 năm) hoặc 100.000 km, tùy điều kiện nào đến trước.
+- Ắc quy 12 tháng hoặc 20.000 km; lốp 24 tháng hoặc 50.000 km.
